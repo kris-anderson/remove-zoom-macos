@@ -1,6 +1,6 @@
 # remove-zoom-macos
 
-![CI](https://github.com/kris-anderson/remove-zoom-macos/workflows/CI/badge.svg?branch=master&event=push)
+![CI](https://github.com/kris-anderson/remove-zoom-macos/workflows/CI/badge.svg?branch=main&event=push)
 ![license type](https://img.shields.io/github/license/kris-anderson/remove-zoom-macos)
 
 ## Highlights
@@ -31,7 +31,7 @@
 1. Open your terminal and run this single command
 
    ```shell
-   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/kris-anderson/remove-zoom-macos/master/remove_zoom_macos.sh)"
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/kris-anderson/remove-zoom-macos/main/remove_zoom_macos.sh)"
    ```
 
 ### Manual Method
@@ -41,7 +41,7 @@
 2. Download the `remove_zoom_macos.sh` script
 
    ```shell
-   wget https://raw.githubusercontent.com/kris-anderson/remove-zoom-macos/master/remove_zoom_macos.sh
+   wget https://raw.githubusercontent.com/kris-anderson/remove-zoom-macos/main/remove_zoom_macos.sh
    ```
 
 3. Add execute permissions to the script
